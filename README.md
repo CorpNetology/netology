@@ -1,5 +1,3 @@
 # Hello, world!
 
-I love java
-
-shutdown now
+I love java and python
